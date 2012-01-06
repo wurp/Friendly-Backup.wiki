@@ -3,7 +3,7 @@ Welcome to the Friendly-Backup wiki!
 [FAQ][FAQ] | [Installation][Installation] | [Contact][Contact]
 
 ## Warning
-This software is currently in ALPHA.  Basic backup and restore work, but it is NOT user friendly and NOT thoroughly tested.
+This software [GitHub] is currently in ALPHA.  Basic backup and restore work, but it is NOT user friendly and NOT thoroughly tested.
 
 Interest in the final vision will determine whether this project gets the love it needs to reach that vision.  Please let me know what features you'd like to see next at bobbymartin2@gmail.com.
 
