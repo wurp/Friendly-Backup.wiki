@@ -3,7 +3,7 @@ Welcome to the Friendly-Backup wiki!
 ## Warning
 This software is currently in ALPHA.  Basic backup and restore work, but it is NOT user friendly and NOT thoroughly tested.
 
-## What it does
+## What it does now
 You point Friendly Backup at a directory, and at some other computers running Friendly Backup, and it backs up your data to those computers each night.  Your data is encrypted using standard public key encryption algorithms.  The data is encoded and split across all the storage nodes in such a way that the data stored is 50% larger than the data backed up, but only 2/3 of the stored data is necessary to restore the original.
 
 The upshot is that you get distributed, offsite backups.  Your data (including filenames) are opaque to anyone without your password and private key, and as long as 2/3 of the storage nodes are available, you can recover your backups.
