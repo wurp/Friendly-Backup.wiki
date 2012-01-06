@@ -3,7 +3,7 @@
 ***
 
 ## Overview
-Remember, this software is currently in alpha.  The installation process is not easy yet, but I really appreciate your testing help and feedback!
+Remember, this software is currently in alpha.  The installation process is not easy yet, but I really appreciate your testing help and [feedback](Contact)!
 
 If you already have it running, see [Usage](Usage).
 
