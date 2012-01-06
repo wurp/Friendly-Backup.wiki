@@ -37,9 +37,10 @@ TODO
 TODO
 
 ### Copy keys
-Copy your secring.gpg and pubring.gpg file from gpg's home to <installation directory>/friendly-backup/gnupg.
+Copy your secring.gpg and pubring.gpg file from gpg's home to &lt;installation directory&gt;/friendly-backup/gnupg.
 
-For Windows, the gpg home is TODO.  For Linux and Mac, the gpg home is ~/.gpg.
+* For Windows, the gpg home is TODO.
+* For Linux and Mac, the gpg home is ~/.gpg.
 
 ### Edit BackupConfig.properties
 TODO
@@ -47,7 +48,7 @@ TODO
 ### Run it!
 
 * On Windows, double click run.cmd in the installation directory.
-* On Linux, unix or Mac, go to the installation directory in a terminal and type ./run.sh
+* On Linux or Mac, go to the installation directory in a terminal and type ./run.sh
 
 It should pop up a window asking for your password.  Enter the password you used when you created your gpg keys.
 
