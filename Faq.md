@@ -2,4 +2,4 @@
 
 ***
 
-TODO Send me some questions.  See [Contact](wiki/Contact).
+TODO Send me some questions.  See [Contact](Contact).
