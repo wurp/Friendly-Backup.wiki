@@ -1,8 +1,4 @@
-Welcome to the Friendly-Backup wiki!
-
-***
-
-[FAQ](FAQ) | [Installation](Installation) | [Contact](Contact)
+**[FAQ](FAQ)** | **[Installation](Installation)** | **[Contact](Contact)**
 
 ***
 
@@ -20,11 +16,14 @@ The upshot is that you get distributed, offsite backups.  Your data (including f
 The current final vision is that you install Friendly Backup, tell it your email address and set up a password, and it just starts doing nightly backups with no configuration needed.
 
 The basic install will have to make some assumptions:
+
 * some standard set of directory trees would be backed up, e.g. "C:\Documents and Settings"
 * some standard amount of space would have to be allocated, e.g. 12 gigs of space allocated, and no more than 8 gigs of local data backed up
 * your data would be distributed to other FB computers based on analysis of how reliable each FB computer is
 
+
 You will have some additional options.  You will be able to:
+
 * change which directories are backed up
 * blacklist some files or directories so they are not backed up
 * set some directories to be backed up with minimal encryption, which would mean you could share storage with other people backing up those same files.  Those files would be mostly "free", taking up much less space from your backup.
@@ -35,6 +34,7 @@ You will have some additional options.  You will be able to:
 * backup your android phone
 
 ## Caveats with the current version
+
 * while the encryption algorithm is standard (RSA and CAST5), new encryption code should always be examined and tested before you trust it with sensitive data
 * you have to manually configure the port and IP or hostname of the computers where your backups get stored
 * the way you initiate a restore is by manually creating a file 'restore.txt' in the directory where FB is running :-)
