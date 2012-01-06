@@ -1,4 +1,4 @@
-**[Home](Home)** | **[Installation](Installation)** | **[Contact](Contact)**
+**[Home](Home)** | **FAQ** | **[Installation](Installation)** | **[Contact](Contact)**
 
 ***
 
