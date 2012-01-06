@@ -5,7 +5,7 @@
 ## Overview
 Remember, this software is currently in alpha.  The installation process is not easy yet, but I really appreciate your testing help and [feedback](Contact)!
 
-If you already have it running, see [Usage](Usage).
+If you already have Friendly Backup running, see [Usage](Usage).
 
 The required steps to install are:
 
