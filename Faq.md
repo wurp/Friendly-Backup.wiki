@@ -1,4 +1,4 @@
-**[Home](wiki)** | **[Installation](wiki/Installation)** | **[Contact](wiki/Contact)**
+**[Home](Home)** | **[Installation](Installation)** | **[Contact](Contact)**
 
 ***
 
