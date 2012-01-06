@@ -1,0 +1,7 @@
+**[Home](Home)** | **[FAQ](FAQ)** | **[Installation](Installation)** | **Contact**
+
+***
+
+* bobbymartin2@gmail.com on Google +, email or Google Talk
+
+I will answer all emails sent in good faith.
