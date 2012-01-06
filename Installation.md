@@ -26,6 +26,9 @@ Optional steps:
 TODO
 
 ### Unzip
+Open friendly-backup.zip and drag the friendly-backup directory you find inside to your desired installation location.  On Windows, this might be your Desktop or Home directory (the parent directory of Desktop).  On Linux or Mac, this might be your home directory.
+
+Warning!  Don't install into a directory that you want backed up, or you'll end up backing up your database of other people's backups :-)  [Obviously, this will be fixed in a future release]. 
 
 ### Install gpg
 TODO
@@ -34,7 +37,9 @@ TODO
 TODO
 
 ### Copy keys
-TODO
+Copy your secring.gpg and pubring.gpg file from gpg's home to <installation directory>/friendly-backup/gnupg.
+
+For Windows, the gpg home is TODO.  For Linux and Mac, the gpg home is ~/.gpg.
 
 ### Edit BackupConfig.properties
 TODO
