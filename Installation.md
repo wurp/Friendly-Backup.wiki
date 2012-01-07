@@ -26,15 +26,29 @@ Optional steps:
 TODO
 
 ### Unzip
-Open friendly-backup.zip and drag the friendly-backup directory you find inside to your desired installation location.  On Windows, this might be your Desktop or Home directory (the parent directory of Desktop).  On Linux or Mac, this might be your home directory.
+Open friendly-backup.zip and drag the friendly-backup directory you find inside to your desired installation location.
+
+* On Windows, this might be your Desktop or Home directory (the parent directory of Desktop).
+* On Linux or Mac, this might be your ~ (home) directory.
 
 Warning!  Don't install into a directory that you want backed up, or you'll end up backing up your database of other people's backups :-)  [Obviously, this will be fixed in a future release]. 
 
 ### Install gpg
-TODO
+* [Windows download](http://gnupg.org.favoritelinks.net/binary/gnupg-w32cli-1.4.9.exe)
+* Linux: Install package 'gpg'
+* [Mac download site](http://www.gpgtools.org/)
 
 ### Generate keys
-TODO
+Run "gpg --gen-key".  You should select a key option that can be used for signing and encrypting; for me this was option 1, DSA and Elgamal.
+
+* You can use the default keysize
+* Enter your name (or a nickname) [*remember this; you'll need to enter it into BackupConfig.properties*]
+* Enter your email address
+* Enter a comment if you like.  (Perhaps "key for friendly backup").
+* Enter 'O' to indicate your parameters are all correct.
+* Enter a passphrase.  [*remember this; you'll need to enter it each time you start Friendly Backup*]
+
+Anyone (and only someone) who has your passphrase and a copy of your secret keyring (secring.gpg) will be able to access your backed up files.
 
 ### Copy keys
 Copy your secring.gpg and pubring.gpg file from gpg's home to &lt;installation directory&gt;/friendly-backup/gnupg.
