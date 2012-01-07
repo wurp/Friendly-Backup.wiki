@@ -8,6 +8,7 @@ Remember, this software is currently in alpha.  The installation process is not 
 If you already have Friendly Backup running, see [Usage](Usage).
 
 The required steps to install are:
+<br/>_Keep scrolling down to see details on each step_
 
 1. Download the zip file
 1. Unzip in your desired install location
