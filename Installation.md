@@ -60,10 +60,13 @@ Copy your secring.gpg and pubring.gpg file from gpg's home to &lt;installation d
 
 ### Edit BackupConfig.properties
 On the line
-  myName=MyNickName
+
+    myName=MyNickName
+
 change MyNickName to be the name you used when creating your gpg keys (or a portion of the name, e.g. it's OK to use 'bobby' or 'bob' if you typed 'bobby martin' as your name).
 
 You can also optionally change other parameters; see [Configuring](Configuring).
+
 
 ### Run it!
 
