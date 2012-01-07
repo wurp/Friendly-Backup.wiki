@@ -24,7 +24,8 @@ Optional steps:
 ## Required steps
 ### Download
 * [Friendly Backup download](http://bobbymartin.name/static/download/friendly-backup.zip)
-** (Yep, it's the same download for Windows, Linux and Mac.).
+
+_(Yep, it's the same download for Windows, Linux and Mac.)_
 
 ### Unzip
 Open friendly-backup.zip and drag the friendly-backup directory you find inside to your desired installation location.
