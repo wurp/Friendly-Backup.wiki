@@ -34,6 +34,8 @@ Open friendly-backup.zip and drag the friendly-backup directory you find inside 
 Warning!  Don't install into a directory that you want backed up, or you'll end up backing up your database of other people's backups :-)  [Obviously, this will be fixed in a future release]. 
 
 ### Install gpg
+I'm using version 1.4.9, but other 1.4 or 2.0 versions should work too.
+
 * [Windows download](http://gnupg.org.favoritelinks.net/binary/gnupg-w32cli-1.4.9.exe)
 * Linux: Install package 'gpg'
 * [Mac download site](http://www.gpgtools.org/)
@@ -57,7 +59,11 @@ Copy your secring.gpg and pubring.gpg file from gpg's home to &lt;installation d
 * For Linux and Mac, the gpg home is ~/.gpg.
 
 ### Edit BackupConfig.properties
-TODO
+On the line
+  myName=MyNickName
+change MyNickName to be the name you used when creating your gpg keys (or a portion of the name, e.g. it's OK to use 'bobby' or 'bob' if you typed 'bobby martin' as your name).
+
+You can also optionally change other parameters; see [Configuring](Configuring).
 
 ### Run it!
 
