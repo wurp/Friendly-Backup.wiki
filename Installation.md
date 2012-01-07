@@ -11,6 +11,7 @@ The required steps to install are:
 
 1. Download the zip file
 1. Unzip in your desired install location
+1. Install Java enhanced encryption
 1. Install gpg
 1. Generate keys with gpg
 1. Copy or move the keys to the gnupg directory in Friendly Backup
@@ -34,6 +35,13 @@ Open friendly-backup.zip and drag the friendly-backup directory you find inside 
 * On Linux or Mac, this might be your ~ (home) directory.
 
 Warning!  Don't install into a directory that you want backed up, or you'll end up backing up your database of other people's backups :-)  [Obviously, this will be fixed in a future release]. 
+
+### Install Java enhanced encryption
+By default, Java puts limits on the maximum key length you can use.  This step removes that key length restriction.
+
+It's not strictly necessary to remove the key length restriction, but these instructions assume that you have done so, and your data will be more secure if you do.
+
+Just download the files from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jce-6-download-429243.html) and replace the two files inside Java as described on the download page.
 
 ### Install gpg
 I'm using version 1.4.9, but other 1.4 or 2.0 versions should work too.
