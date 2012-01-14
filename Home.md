@@ -33,6 +33,9 @@ You will have some additional options.  You will be able to:
 * let computers "piggyback" off storage made available by one of your computers running FB.  For example, if you have a laptop that is often offline, you can have a desktop that offers FB storage, then let the laptop piggyback off the desktop so the laptop can back data up even though it is unreliable as a storing computer.
 * backup your android phone
 
+## Why do I want it?
+[Why](wiki/Why)
+
 ## Caveats with the current version
 
 * while the encryption algorithm is standard (RSA and CAST5), new encryption code should always be examined and tested before you trust it with sensitive data
