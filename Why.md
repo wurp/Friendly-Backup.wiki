@@ -1,6 +1,7 @@
 If you already have an offsite backup solution you love with no monthly fee, then you don't want this.
 
 You want it if you have ever:
+
 * Had a hard drive crash
 * Deleted a file then wanted it back afterward
 * Wanted to share a file with a friend (a file you have the rights to, of course)
