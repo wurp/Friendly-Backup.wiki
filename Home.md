@@ -36,6 +36,9 @@ You will have some additional options.  You will be able to:
 ## Why do I want it?
 [Why](wiki/Why)
 
+## API
+The Friendly Backup datastore is intended to be useful for much more than backup.  The datastore is a secure, distributed universally accessible for either read or write, and handles both encryption and signing of data.  See the [API](wiki/API) for how to use the datastore for your application.
+
 ## Caveats with the current version
 
 * while the encryption algorithm is standard (RSA and CAST5), new encryption code should always be examined and tested before you trust it with sensitive data
