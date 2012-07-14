@@ -26,7 +26,7 @@ You will have some additional options.  You will be able to:
 
 * change which directories are backed up
 * blacklist some files or directories so they are not backed up
-* set some directories to be backed up with minimal encryption, which would mean you could share storage with other people backing up those same files.  Those files would be mostly "free", taking up much less space from your backup.
+* set some directories to be backed up with minimal encryption (as opposed to the default full encryption), which would mean you could share storage with other people backing up those same files.  Those files would be mostly "free", taking up much less space from your backup.
 * change how much space to allocate for backup, which also changes how much space you back up
 * change which FB computers you back up to, e.g. backing up only to friends' computers, or backing up to some service that guarantees your data will continue to be available.
 * choose how many revisions to store of each directory
