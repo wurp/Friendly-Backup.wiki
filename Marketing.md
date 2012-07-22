@@ -14,12 +14,12 @@ Friendly Backup makes it easy to securely store and share all your data, totally
 * How to share data
 * Marking some data more crash resistant
 * The Future
-** contracts and purchases
-** OAuth
-** loading files from the internet even when only locally connected
-** virus detection
-** serverless internet services
-** 'free' storage of more widely shared files
+ * contracts and purchases
+ * OAuth
+ * loading files from the internet even when only locally connected
+ * virus detection
+ * serverless internet services
+ * 'free' storage of more widely shared files
 
 ### TODO
 * _people don't know what a 'node' is_
