@@ -50,3 +50,5 @@ The Friendly Backup datastore is intended to be useful for much more than backup
 * it doesn't yet delete old files that were changed or removed since previous backups
 * installation is manually unzipping to the destination location then manually editing a properties file
 * there is no restriction on how much of your hard drive your friends can use up with their backups - you just have to trust the people that you tell about your FB IP & port
+
+[DevNotes](DevNotes)
