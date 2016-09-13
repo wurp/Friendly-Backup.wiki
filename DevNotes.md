@@ -1,5 +1,7 @@
 http://stackoverflow.com/questions/68113/how-to-create-a-windows-service-from-java-app
 
+http://joeyh.name/blog/entry/PoW_bucket_bloom/
+
 https://netbeans.org/kb/articles/javase-deploy.html
 
 FreeNet? DHT
