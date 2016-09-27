@@ -36,3 +36,8 @@ DHT participation. Mandatory.
 Signature checker. Mandatory.
 Hashcode validator. Mandatory.
 Lease checker. Mandatory.
+
+# Read the code for:
+* git
+* a bittorrent implementation
+* https://github.com/datproject/docs/blob/master/papers/dat-paper.md
