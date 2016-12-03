@@ -17,7 +17,7 @@ The current final vision is that you install Friendly Backup, tell it your email
 
 The basic install will have to make some assumptions:
 
-* some standard set of directory trees would be backed up, e.g. "C:\Documents and Settings"
+* some standard set of directory trees would be backed up, e.g. "C:\Documents and Settings" or "/home/yourname/"
 * some standard amount of space would have to be allocated, e.g. 12 gigs of space allocated, and no more than 8 gigs of local data backed up
 * your data would be distributed to other FB computers based on analysis of how reliable each FB computer is
 
