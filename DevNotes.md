@@ -4,6 +4,8 @@ http://joeyh.name/blog/entry/PoW_bucket_bloom/
 
 https://netbeans.org/kb/articles/javase-deploy.html
 
+Similar project, piggyback? https://github.com/christophetd/duplicacy-autobackup
+
 FreeNet? DHT
 
 Every node attempts to be a UDP NAT-spanning handshake server.
