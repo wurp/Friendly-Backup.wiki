@@ -33,6 +33,9 @@ You will have some additional options.  You will be able to:
 * let computers "piggyback" off storage made available by one of your computers running FB.  For example, if you have a laptop that is often offline, you can have a desktop that offers FB storage, then let the laptop piggyback off the desktop so the laptop can back data up even though it is unreliable as a storing computer.
 * backup your android phone
 
+Some new features come with the final vision:
+* You'll only "pay" for backing up data that's unique to you. If other people back the same files as you, it's deduplicated. So the 8 gig of backup space you get really only gets taken up by unique files you have, not things like movies, your operating system, installed applications, etc.
+
 ## Why do I want it?
 [Why](wiki/Why)
 
