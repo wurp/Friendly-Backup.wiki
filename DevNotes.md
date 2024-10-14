@@ -76,6 +76,23 @@ graph TB
     class Internet internet;
 ```
 
+# Data transform pipeline
+## Design diagrams
+```mermaid
+graph LR
+    File[Input File] --> Rabin[Rabin Chunking Transformer]
+    Rabin --> |Multiple chunks| Compress[Compression Transformer]
+    Compress --> Erasure[Erasure Generation Transformer]
+    Erasure --> |Multiple chunks| CBA[Content-Based Addressing]
+    CBA --> DHT[(DHT)]
+
+    classDef default fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef file fill:#ff9,stroke:#333,stroke-width:2px;
+    classDef dht fill:#9ff,stroke:#333,stroke-width:2px;
+    
+    class File file;
+    class DHT dht;
+```
 # Components:
 ## Downloaders:
 Signature checker. Mandatory.
